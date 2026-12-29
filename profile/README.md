@@ -9,8 +9,8 @@
   <a href="https://github.com/herdofmacs/homebrew-tap"><b>Homebrew tap</b></a>
 </p>
 
-HerdOfMacs looks after an Apple Silicon Mac that is always on. An apple in the menu bar
-shows how the Mac is doing, and a Telegram bot tells you when something is wrong. The bot
+HerdOfMacs looks after Apple Silicon Macs that are always on. An apple in the menu bar
+shows how each Mac is doing, and a Telegram bot tells you when something is wrong. The bot
 also starts Claude or Codex sessions on the Mac, which you then control from your phone.
 
 <table>
